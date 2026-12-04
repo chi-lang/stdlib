@@ -48,13 +48,13 @@ pub fn forEach[K,V](m: Map[K,V], f: (K,V) -> unit) {
 }
 
 pub fn mapKeys[K,V,R](m: Map[K,V], f: (K,V) -> R): Map[R,V] {
-    val new = emptyMap[R,V]()
+    val new: Map[R,V] = emptyMap()
     embedLua("for k,v in pairs(m.map) do new.map[f(k,v)] = v end")
     new
 }
 
 pub fn mapValues[K,V,R](m: Map[K,V], f: (K,V) -> R): Map[K,R] {
-    val new = emptyMap[K,R]()
+    val new: Map[K,R] = emptyMap()
     embedLua("for k,v in pairs(m.map) do new.map[k] = f(k,v) end")
     new
 }
