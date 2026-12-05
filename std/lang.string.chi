@@ -10,7 +10,7 @@ pub fn len(s: string): int {
     luaExpr("utf8.len(s)")
 }
 
-pub fn reverse(s: string) {
+pub fn reverse(s: string): string {
     luaExpr("chistr.reverse(s)")
 }
 

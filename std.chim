@@ -134,7 +134,7 @@ do function __P_.toInt(f)
 local _chi_tmp0=__std__math.floor(f);return _chi_tmp0 end;
  end;
 function __P_.hashCode(f)
-local _chi_tmp1=__P_.toInt((f * (1000.0)));local _chi_tmp2=__std__lang_int.hashCode(_chi_tmp1);return _chi_tmp2 end;
+local _chi_tmp1=__std__lang_int.hashCode;local _chi_tmp2=__P_.toInt((f * (1000.0)));local _chi_tmp3=_chi_tmp1(_chi_tmp2);return _chi_tmp3 end;
 return __P_
  end;local _chi_info=debug.getinfo(_chi_run,'S');local _chi_source=_chi_info.source;local _chi_short_source=_chi_info.short_src;if string.sub(_chi_source,1,1)=='@' then _chi_source=string.sub(_chi_source,2) end;_chi_line_map[2]=5;_chi_line_map[3]=6;_chi_line_map[4]=7;_chi_line_map[5]=8;_chi_line_map[6]=9;_chi_line_map[7]=10;_chi_line_map[8]=11;_chi_line_map[9]=12;_chi_line_map[10]=13;_chi_line_map[11]=14;_chi_line_map[12]=15;_chi_line_map[13]=16;_chi_line_map[14]=17;_chi_line_map[15]=18;_chi_line_map[16]=19;_chi_line_map[17]=20;_chi_line_map[18]=21;_chi_line_map[19]=22;_chi_line_map[20]=23;_chi_line_map[21]=24;_chi_line_map[22]=25;_chi_line_map[23]=26;_chi_line_map[24]=28;_chi_line_map[25]=29;_chi_line_map[26]=28;_chi_line_map[27]=32;_chi_line_map[28]=33;_chi_line_map[29]=32;local function _chi_error(err) local _chi_message=tostring(err); for _chi_generated,_chi_source_line in pairs(_chi_line_map) do local _chi_token=_chi_short_source..':'.._chi_generated..':'; local _chi_start,_chi_end=string.find(_chi_message,_chi_token,1,true); if _chi_start then return string.sub(_chi_message,1,_chi_start-1).._chi_source..':'.._chi_source_line..':'..string.sub(_chi_message,_chi_end+1) end end; return _chi_message end;local _chi_ok,_chi_result=xpcall(_chi_run,_chi_error);if not _chi_ok then error(_chi_result,0) end;return _chi_result end;m4();function m5() local _chi_line_map={};local function _chi_run()local __P_ = package.loaded['std/lang.option'] or {_package={},_types={}};package.loaded['std/lang.option'] = __P_;local __S_ = __P_._package;local __T_ = __P_._types;__S_.asOption={public=true,mutable=false,type='{tag="fn",types={{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}},{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}}},typeParams={"T"},defaults=0}'};__S_.valueOr={public=true,mutable=false,type='{tag="fn",types={{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}},{tag="var",name="T",level=1},{tag="var",name="T",level=1}},typeParams={"T"},defaults=0}'};__S_.orElse={public=true,mutable=false,type='{tag="fn",types={{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}},{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}},{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}}},typeParams={"T"},defaults=0}'};__S_.map={public=true,mutable=false,type='{tag="fn",types={{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}},{tag="fn",types={{tag="var",name="T",level=1},{tag="sum",ids={},lhs={tag="var",name="R",level=1},rhs={tag="unit"},typeParams={"T"}}},typeParams={"T","R"},defaults=0},{tag="sum",ids={},lhs={tag="var",name="R",level=1},rhs={tag="unit"},typeParams={"T"}}},typeParams={"T","R"},defaults=0}'};__S_.ifPresent={public=true,mutable=false,type='{tag="fn",types={{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}},{tag="fn",types={{tag="var",name="T",level=1},{tag="unit"}},typeParams={"T"},defaults=0},{tag="unit"}},typeParams={"T"},defaults=0}'};__T_.Option='{tag="sum",ids={},lhs={tag="var",name="T",level=1},rhs={tag="unit"},typeParams={"T"}}';
 do function __P_.asOption(value)
@@ -265,39 +265,39 @@ do function __P_.joinToString(sa)
 local _chi_tmp30=chistr.concat(unpack(sa));return _chi_tmp30 end;
  end;
 function __P_.joinToStringWithSeparator(sa,sep)
-local _chi_tmp31=__P_.intersperse(sa,sep);local _chi_tmp32=__P_.joinToString(_chi_tmp31);return _chi_tmp32 end;
+local _chi_tmp31=__P_.joinToString;local _chi_tmp32=__P_.intersperse(sa,sep);local _chi_tmp33=_chi_tmp31(_chi_tmp32);return _chi_tmp33 end;
 return __P_
- end;local _chi_info=debug.getinfo(_chi_run,'S');local _chi_source=_chi_info.source;local _chi_short_source=_chi_info.short_src;if string.sub(_chi_source,1,1)=='@' then _chi_source=string.sub(_chi_source,2) end;_chi_line_map[2]=6;_chi_line_map[3]=7;_chi_line_map[4]=6;_chi_line_map[5]=10;_chi_line_map[6]=11;_chi_line_map[7]=10;_chi_line_map[8]=14;_chi_line_map[9]=15;_chi_line_map[10]=14;_chi_line_map[11]=18;_chi_line_map[12]=19;_chi_line_map[13]=18;_chi_line_map[14]=22;_chi_line_map[15]=23;_chi_line_map[16]=22;_chi_line_map[17]=26;_chi_line_map[18]=27;_chi_line_map[19]=26;_chi_line_map[20]=30;_chi_line_map[21]=31;_chi_line_map[22]=32;_chi_line_map[23]=30;_chi_line_map[24]=35;_chi_line_map[25]=36;_chi_line_map[26]=35;_chi_line_map[27]=39;_chi_line_map[28]=40;_chi_line_map[29]=39;_chi_line_map[30]=43;_chi_line_map[31]=44;_chi_line_map[32]=43;_chi_line_map[33]=47;_chi_line_map[34]=48;_chi_line_map[35]=49;_chi_line_map[36]=47;_chi_line_map[37]=52;_chi_line_map[38]=53;_chi_line_map[39]=54;_chi_line_map[40]=52;_chi_line_map[41]=57;_chi_line_map[42]=58;_chi_line_map[43]=59;_chi_line_map[44]=60;_chi_line_map[45]=57;_chi_line_map[46]=63;_chi_line_map[47]=64;_chi_line_map[48]=63;_chi_line_map[49]=67;_chi_line_map[50]=68;_chi_line_map[51]=67;_chi_line_map[52]=71;_chi_line_map[53]=72;_chi_line_map[54]=71;_chi_line_map[55]=75;_chi_line_map[56]=76;_chi_line_map[57]=77;_chi_line_map[58]=78;_chi_line_map[59]=75;_chi_line_map[60]=81;_chi_line_map[61]=82;_chi_line_map[62]=83;_chi_line_map[63]=84;_chi_line_map[64]=81;_chi_line_map[65]=87;_chi_line_map[66]=88;_chi_line_map[67]=87;_chi_line_map[68]=91;_chi_line_map[69]=92;_chi_line_map[70]=93;_chi_line_map[71]=94;_chi_line_map[72]=91;_chi_line_map[73]=97;_chi_line_map[74]=98;_chi_line_map[75]=99;_chi_line_map[76]=100;_chi_line_map[77]=97;_chi_line_map[78]=103;_chi_line_map[79]=104;_chi_line_map[80]=105;_chi_line_map[81]=106;_chi_line_map[82]=107;_chi_line_map[83]=108;_chi_line_map[84]=109;_chi_line_map[85]=108;_chi_line_map[86]=106;_chi_line_map[87]=112;_chi_line_map[88]=103;_chi_line_map[89]=115;_chi_line_map[90]=116;_chi_line_map[91]=115;_chi_line_map[92]=119;_chi_line_map[93]=120;_chi_line_map[94]=119;_chi_line_map[95]=123;_chi_line_map[96]=124;_chi_line_map[97]=123;local function _chi_error(err) local _chi_message=tostring(err); for _chi_generated,_chi_source_line in pairs(_chi_line_map) do local _chi_token=_chi_short_source..':'.._chi_generated..':'; local _chi_start,_chi_end=string.find(_chi_message,_chi_token,1,true); if _chi_start then return string.sub(_chi_message,1,_chi_start-1).._chi_source..':'.._chi_source_line..':'..string.sub(_chi_message,_chi_end+1) end end; return _chi_message end;local _chi_ok,_chi_result=xpcall(_chi_run,_chi_error);if not _chi_ok then error(_chi_result,0) end;return _chi_result end;m6();function m7() local _chi_line_map={};local function _chi_run()local __P_ = package.loaded['std/lang.string'] or {_package={},_types={}};package.loaded['std/lang.string'] = __P_;local __S_ = __P_._package;local __T_ = __P_._types;__S_.len={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.reverse={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="unit"}},typeParams={},defaults=0}'};__S_.find={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="sum",ids={},lhs={tag="int",ids={{"std","lang.string","CodePoint"}}},rhs={tag="unit"},typeParams={"T"}}},typeParams={},defaults=1}'};__S_.substring={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="string"}},typeParams={},defaults=2}'};__S_.toLower={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.toUpper={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.replace={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.replaceAll={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.codePointAt={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.codePoints={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="sum",ids={},lhs={tag="int",ids={{"std","lang.string","CodePoint"}}},rhs={tag="unit"},typeParams={"T"}}},typeParams={},defaults=0}},typeParams={},defaults=0}'};__S_.isWhitespace={public=true,mutable=false,type='{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0}'};__S_.isDigit={public=true,mutable=false,type='{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0}'};__S_.forEachCodePoint={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="unit"}},typeParams={},defaults=0},{tag="unit"}},typeParams={},defaults=0}'};__S_.allCodePoints={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0},{tag="bool"}},typeParams={},defaults=0}'};__S_.anyCodePoint={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0},{tag="bool"}},typeParams={},defaults=0}'};__S_.isEmpty={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.isNotEmpty={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.isBlank={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.trimStart={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.trimEnd={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.trim={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.startsWith={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.endsWith={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.contains={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.split={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="array",elem={tag="string"},typeParams={},ids={{"std","lang.array","array"}}}},typeParams={},defaults=0}'};__S_.removePrefix={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.hashCode={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.toInt={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.toFloat={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="float"}},typeParams={},defaults=0}'};__S_.charCodeAt={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.fromCharCode={public=true,mutable=false,type='{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="string"}},typeParams={},defaults=0}'};__S_.byteSub={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="string"}},typeParams={},defaults=0}'};__S_.byteLen={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__T_.CodePoint='{tag="int",ids={{"std","lang.string","CodePoint"}}}';local __std__lang = require("std/lang");local __std__math = require("std/math");
+ end;local _chi_info=debug.getinfo(_chi_run,'S');local _chi_source=_chi_info.source;local _chi_short_source=_chi_info.short_src;if string.sub(_chi_source,1,1)=='@' then _chi_source=string.sub(_chi_source,2) end;_chi_line_map[2]=6;_chi_line_map[3]=7;_chi_line_map[4]=6;_chi_line_map[5]=10;_chi_line_map[6]=11;_chi_line_map[7]=10;_chi_line_map[8]=14;_chi_line_map[9]=15;_chi_line_map[10]=14;_chi_line_map[11]=18;_chi_line_map[12]=19;_chi_line_map[13]=18;_chi_line_map[14]=22;_chi_line_map[15]=23;_chi_line_map[16]=22;_chi_line_map[17]=26;_chi_line_map[18]=27;_chi_line_map[19]=26;_chi_line_map[20]=30;_chi_line_map[21]=31;_chi_line_map[22]=32;_chi_line_map[23]=30;_chi_line_map[24]=35;_chi_line_map[25]=36;_chi_line_map[26]=35;_chi_line_map[27]=39;_chi_line_map[28]=40;_chi_line_map[29]=39;_chi_line_map[30]=43;_chi_line_map[31]=44;_chi_line_map[32]=43;_chi_line_map[33]=47;_chi_line_map[34]=48;_chi_line_map[35]=49;_chi_line_map[36]=47;_chi_line_map[37]=52;_chi_line_map[38]=53;_chi_line_map[39]=54;_chi_line_map[40]=52;_chi_line_map[41]=57;_chi_line_map[42]=58;_chi_line_map[43]=59;_chi_line_map[44]=60;_chi_line_map[45]=57;_chi_line_map[46]=63;_chi_line_map[47]=64;_chi_line_map[48]=63;_chi_line_map[49]=67;_chi_line_map[50]=68;_chi_line_map[51]=67;_chi_line_map[52]=71;_chi_line_map[53]=72;_chi_line_map[54]=71;_chi_line_map[55]=75;_chi_line_map[56]=76;_chi_line_map[57]=77;_chi_line_map[58]=78;_chi_line_map[59]=75;_chi_line_map[60]=81;_chi_line_map[61]=82;_chi_line_map[62]=83;_chi_line_map[63]=84;_chi_line_map[64]=81;_chi_line_map[65]=87;_chi_line_map[66]=88;_chi_line_map[67]=87;_chi_line_map[68]=91;_chi_line_map[69]=92;_chi_line_map[70]=93;_chi_line_map[71]=94;_chi_line_map[72]=91;_chi_line_map[73]=97;_chi_line_map[74]=98;_chi_line_map[75]=99;_chi_line_map[76]=100;_chi_line_map[77]=97;_chi_line_map[78]=103;_chi_line_map[79]=104;_chi_line_map[80]=105;_chi_line_map[81]=106;_chi_line_map[82]=107;_chi_line_map[83]=108;_chi_line_map[84]=109;_chi_line_map[85]=108;_chi_line_map[86]=106;_chi_line_map[87]=112;_chi_line_map[88]=103;_chi_line_map[89]=115;_chi_line_map[90]=116;_chi_line_map[91]=115;_chi_line_map[92]=119;_chi_line_map[93]=120;_chi_line_map[94]=119;_chi_line_map[95]=123;_chi_line_map[96]=124;_chi_line_map[97]=123;local function _chi_error(err) local _chi_message=tostring(err); for _chi_generated,_chi_source_line in pairs(_chi_line_map) do local _chi_token=_chi_short_source..':'.._chi_generated..':'; local _chi_start,_chi_end=string.find(_chi_message,_chi_token,1,true); if _chi_start then return string.sub(_chi_message,1,_chi_start-1).._chi_source..':'.._chi_source_line..':'..string.sub(_chi_message,_chi_end+1) end end; return _chi_message end;local _chi_ok,_chi_result=xpcall(_chi_run,_chi_error);if not _chi_ok then error(_chi_result,0) end;return _chi_result end;m6();function m7() local _chi_line_map={};local function _chi_run()local __P_ = package.loaded['std/lang.string'] or {_package={},_types={}};package.loaded['std/lang.string'] = __P_;local __S_ = __P_._package;local __T_ = __P_._types;__S_.len={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.reverse={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.find={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="sum",ids={},lhs={tag="int",ids={{"std","lang.string","CodePoint"}}},rhs={tag="unit"},typeParams={"T"}}},typeParams={},defaults=1}'};__S_.substring={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="string"}},typeParams={},defaults=2}'};__S_.toLower={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.toUpper={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.replace={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.replaceAll={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.codePointAt={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.codePoints={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="sum",ids={},lhs={tag="int",ids={{"std","lang.string","CodePoint"}}},rhs={tag="unit"},typeParams={"T"}}},typeParams={},defaults=0}},typeParams={},defaults=0}'};__S_.isWhitespace={public=true,mutable=false,type='{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0}'};__S_.isDigit={public=true,mutable=false,type='{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0}'};__S_.forEachCodePoint={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="unit"}},typeParams={},defaults=0},{tag="unit"}},typeParams={},defaults=0}'};__S_.allCodePoints={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0},{tag="bool"}},typeParams={},defaults=0}'};__S_.anyCodePoint={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="bool"}},typeParams={},defaults=0},{tag="bool"}},typeParams={},defaults=0}'};__S_.isEmpty={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.isNotEmpty={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.isBlank={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.trimStart={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.trimEnd={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.trim={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.startsWith={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.endsWith={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.contains={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="bool"}},typeParams={},defaults=0}'};__S_.split={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="array",elem={tag="string"},typeParams={},ids={{"std","lang.array","array"}}}},typeParams={},defaults=0}'};__S_.removePrefix={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="string"},{tag="string"}},typeParams={},defaults=0}'};__S_.hashCode={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.toInt={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.toFloat={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="float"}},typeParams={},defaults=0}'};__S_.charCodeAt={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__S_.fromCharCode={public=true,mutable=false,type='{tag="fn",types={{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="string"}},typeParams={},defaults=0}'};__S_.byteSub={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="int",ids={{"std","lang.string","CodePoint"}}},{tag="string"}},typeParams={},defaults=0}'};__S_.byteLen={public=true,mutable=false,type='{tag="fn",types={{tag="string"},{tag="int",ids={{"std","lang.string","CodePoint"}}}},typeParams={},defaults=0}'};__T_.CodePoint='{tag="int",ids={{"std","lang.string","CodePoint"}}}';local __std__lang = require("std/lang");local __std__math = require("std/math");
 do function __P_.len(s)
 local _chi_tmp0=utf8.len(s);return _chi_tmp0 end;
  end;
 do function __P_.reverse(s)
-local _chi_tmp1=chistr.reverse(s);local _chi_tmp2=_chi_tmp1;return; end;
+local _chi_tmp1=chistr.reverse(s);return _chi_tmp1 end;
  end;
 do function __P_.find(s,pattern,from) if from == nil then from=(1);end;
 local r = string.find(s, pattern, from, true); if r then return r end;
 return (nil) end;
  end;
-do function __P_.substring(s,from,to) if from == nil then from=(1);end;if to == nil then local _chi_tmp3=__P_.len(s);to=_chi_tmp3;end;
-local _chi_tmp4=utf8.sub(s, from, to);return _chi_tmp4 end;
+do function __P_.substring(s,from,to) if from == nil then from=(1);end;if to == nil then local _chi_tmp2=__P_.len(s);to=_chi_tmp2;end;
+local _chi_tmp3=utf8.sub(s, from, to);return _chi_tmp3 end;
  end;
 do function __P_.toLower(s)
-local _chi_tmp5=utf8.lower(s);return _chi_tmp5 end;
+local _chi_tmp4=utf8.lower(s);return _chi_tmp4 end;
  end;
 do function __P_.toUpper(s)
-local _chi_tmp6=utf8.upper(s);return _chi_tmp6 end;
+local _chi_tmp5=utf8.upper(s);return _chi_tmp5 end;
  end;
 do function __P_.replace(s,pattern,replacement)
-local _chi_tmp7=chistr.replace(s, pattern, replacement);return _chi_tmp7 end;
+local _chi_tmp6=chistr.replace(s, pattern, replacement);return _chi_tmp6 end;
  end;
 do function __P_.replaceAll(s,pattern,replacement)
-local _chi_tmp8=s:gsub(pattern, replacement);return _chi_tmp8 end;
+local _chi_tmp7=s:gsub(pattern, replacement);return _chi_tmp7 end;
  end;
 do function __P_.codePointAt(s,index)
-local _chi_tmp9=utf8.codepoint(s, index);return _chi_tmp9 end;
+local _chi_tmp8=utf8.codepoint(s, index);return _chi_tmp8 end;
  end;
 do function __P_.codePoints(s)
-local _chi_tmp10=chistr.codePoints(s);return _chi_tmp10 end;
+local _chi_tmp9=chistr.codePoints(s);return _chi_tmp9 end;
  end;
 do function __P_.isWhitespace(cp)
 return ((((28) <= cp) and (cp <= (32))) or (((9) <= cp) and (cp <= (14)))) end;
@@ -306,64 +306,64 @@ do function __P_.isDigit(codePoint)
 return (((48) <= codePoint) and (codePoint <= (57))) end;
  end;
 do function __P_.forEachCodePoint(s,f)
-local _chi_tmp11=__P_.codePoints(s);for cp in _chi_tmp11 do do
-local _chi_tmp12=f(cp); end ::__continue_0:: end;
-local _chi_tmp13=nil;return; end;
+local _chi_tmp10=__P_.codePoints(s);for cp in _chi_tmp10 do do
+local _chi_tmp11=f(cp); end ::__continue_0:: end;
+local _chi_tmp12=nil;return; end;
  end;
 do function __P_.allCodePoints(s,f)
-do local _chi_tmp14=__P_.codePoints(s);for cp in _chi_tmp14 do do
-local _chi_tmp15;local _chi_tmp16=f(cp);local _chi_tmp17=not _chi_tmp16;if _chi_tmp17 then
+do local _chi_tmp13=__P_.codePoints(s);for cp in _chi_tmp13 do do
+local _chi_tmp14;local _chi_tmp15=f(cp);local _chi_tmp16=not _chi_tmp15;if _chi_tmp16 then
 return (false);
  end; end ::__continue_1:: end;
  end;
 return (true) end;
  end;
 do function __P_.anyCodePoint(s,f)
-do local _chi_tmp18=__P_.codePoints(s);for cp in _chi_tmp18 do do
-local _chi_tmp19;local _chi_tmp20=f(cp);if _chi_tmp20 then
+do local _chi_tmp17=__P_.codePoints(s);for cp in _chi_tmp17 do do
+local _chi_tmp18;local _chi_tmp19=f(cp);if _chi_tmp19 then
 return (true);
  end; end ::__continue_2:: end;
  end;
 return (false) end;
  end;
 do function __P_.isEmpty(s)
-local _chi_tmp21=#s == 0;return _chi_tmp21 end;
+local _chi_tmp20=#s == 0;return _chi_tmp20 end;
  end;
 do function __P_.isNotEmpty(s)
-local _chi_tmp22=__P_.isEmpty(s);local _chi_tmp23=not _chi_tmp22;return _chi_tmp23 end;
+local _chi_tmp21=__P_.isEmpty(s);local _chi_tmp22=not _chi_tmp21;return _chi_tmp22 end;
  end;
 do function __P_.isBlank(s)
-local _chi_tmp24=__P_.allCodePoints(s,__P_.isWhitespace);return _chi_tmp24 end;
+local _chi_tmp23=__P_.allCodePoints(s,__P_.isWhitespace);return _chi_tmp23 end;
  end;
 do function __P_.trimStart(s)
-local _chi_tmp25=chistr.trimStart(s);return _chi_tmp25 end;
+local _chi_tmp24=chistr.trimStart(s);return _chi_tmp24 end;
  end;
 do function __P_.trimEnd(s)
-local _chi_tmp26=chistr.trimEnd(s);return _chi_tmp26 end;
+local _chi_tmp25=chistr.trimEnd(s);return _chi_tmp25 end;
  end;
 do function __P_.trim(s)
-local _chi_tmp27=chistr.trim(s);return _chi_tmp27 end;
+local _chi_tmp26=chistr.trim(s);return _chi_tmp26 end;
  end;
 do function __P_.startsWith(s,other)
-local _chi_tmp28=s:sub(1, #other) == other;return _chi_tmp28 end;
+local _chi_tmp27=s:sub(1, #other) == other;return _chi_tmp27 end;
  end;
 do function __P_.endsWith(s,other)
-local _chi_tmp29=#other == 0 or s:sub(-#other) == other;return _chi_tmp29 end;
+local _chi_tmp28=#other == 0 or s:sub(-#other) == other;return _chi_tmp28 end;
  end;
 do function __P_.contains(s,other)
-local _chi_tmp30=s:find(other, 1, true) ~= nil;return _chi_tmp30 end;
+local _chi_tmp29=s:find(other, 1, true) ~= nil;return _chi_tmp29 end;
  end;
 do function __P_.split(s,pattern)
-local _chi_tmp31;do local _chi_tmp32=chistr.split(s, pattern);_chi_tmp31=_chi_tmp32 end;local array=_chi_tmp31;
+local _chi_tmp30;do local _chi_tmp31=chistr.split(s, pattern);_chi_tmp30=_chi_tmp31 end;local array=_chi_tmp30;
 setmetatable(array, array_meta_table);
 return array end;
  end;
 do function __P_.removePrefix(s,prefix)
-local _chi_tmp33;local _chi_tmp34=__P_.startsWith(s,prefix);if _chi_tmp34 then
-local _chi_tmp35=s;local _chi_tmp36=__P_.len(prefix);local _chi_tmp37=__P_.substring(_chi_tmp35,(_chi_tmp36 + (1)));_chi_tmp33=_chi_tmp37
+local _chi_tmp32;local _chi_tmp33=__P_.startsWith(s,prefix);if _chi_tmp33 then
+local _chi_tmp34=__P_.substring;local _chi_tmp35=s;local _chi_tmp36=__P_.len(prefix);local _chi_tmp37=_chi_tmp34(_chi_tmp35,(_chi_tmp36 + (1)));_chi_tmp32=_chi_tmp37
  else
-_chi_tmp33=s
- end;return _chi_tmp33 end;
+_chi_tmp32=s
+ end;return _chi_tmp32 end;
  end;
 do function __P_.hashCode(s)
 local _chi_tmp38;do _chi_tmp38=(0) end;local hc=_chi_tmp38;
@@ -565,10 +565,10 @@ return result end;
 function __P_.toString(set)
 local _chi_tmp45;do local _chi_tmp46={};setmetatable(_chi_tmp46, array_meta_table);_chi_tmp45=_chi_tmp46 end;local elements=_chi_tmp45;
 do local function _chi_tmp47(it)
-local _chi_tmp48=elements;local _chi_tmp49=__std__lang_any.toString(it);local _chi_tmp50=__std__lang_array.addLast(_chi_tmp48,_chi_tmp49);local _chi_tmp51=_chi_tmp50;return; end;
-local _chi_tmp52=__P_.forEach(set,_chi_tmp47); end;
-do local _chi_tmp53 = ', ';local _chi_tmp54=__std__lang_array.joinToStringWithSeparator(elements,(_chi_tmp53));_chi_tmp45=_chi_tmp54 end;local content=_chi_tmp45;
-local _chi_tmp55 = '{';local _chi_tmp56 = '}';local _chi_tmp57=chi_tostring((_chi_tmp55)) .. chi_tostring(content) .. chi_tostring((_chi_tmp56));return _chi_tmp57 end;
+local _chi_tmp48=__std__lang_array.addLast;local _chi_tmp49=elements;local _chi_tmp50=__std__lang_any.toString(it);local _chi_tmp51=_chi_tmp48(_chi_tmp49,_chi_tmp50);local _chi_tmp52=_chi_tmp51;return; end;
+local _chi_tmp53=__P_.forEach(set,_chi_tmp47); end;
+do local _chi_tmp54 = ', ';local _chi_tmp55=__std__lang_array.joinToStringWithSeparator(elements,(_chi_tmp54));_chi_tmp45=_chi_tmp55 end;local content=_chi_tmp45;
+local _chi_tmp56 = '{';local _chi_tmp57 = '}';local _chi_tmp58=chi_tostring((_chi_tmp56)) .. chi_tostring(content) .. chi_tostring((_chi_tmp57));return _chi_tmp58 end;
 return __P_
  end;local _chi_info=debug.getinfo(_chi_run,'S');local _chi_source=_chi_info.source;local _chi_short_source=_chi_info.short_src;if string.sub(_chi_source,1,1)=='@' then _chi_source=string.sub(_chi_source,2) end;_chi_line_map[2]=12;_chi_line_map[3]=13;_chi_line_map[4]=14;_chi_line_map[5]=12;_chi_line_map[6]=17;_chi_line_map[7]=18;_chi_line_map[8]=19;_chi_line_map[9]=20;_chi_line_map[10]=19;_chi_line_map[11]=22;_chi_line_map[12]=17;_chi_line_map[13]=26;_chi_line_map[14]=27;_chi_line_map[15]=28;_chi_line_map[16]=29;_chi_line_map[17]=30;_chi_line_map[18]=29;_chi_line_map[19]=32;_chi_line_map[20]=26;_chi_line_map[21]=35;_chi_line_map[22]=36;_chi_line_map[23]=37;_chi_line_map[24]=38;_chi_line_map[25]=39;_chi_line_map[26]=40;_chi_line_map[27]=39;_chi_line_map[28]=43;_chi_line_map[29]=44;_chi_line_map[30]=43;_chi_line_map[31]=46;_chi_line_map[32]=43;_chi_line_map[33]=35;_chi_line_map[34]=50;_chi_line_map[35]=51;_chi_line_map[36]=52;_chi_line_map[37]=53;_chi_line_map[38]=54;_chi_line_map[39]=50;_chi_line_map[40]=57;_chi_line_map[41]=58;_chi_line_map[42]=59;_chi_line_map[43]=60;_chi_line_map[44]=57;_chi_line_map[45]=63;_chi_line_map[46]=64;_chi_line_map[47]=63;_chi_line_map[48]=67;_chi_line_map[49]=68;_chi_line_map[50]=69;_chi_line_map[51]=70;_chi_line_map[52]=69;_chi_line_map[53]=72;_chi_line_map[54]=67;_chi_line_map[55]=75;_chi_line_map[56]=76;_chi_line_map[57]=77;_chi_line_map[58]=78;_chi_line_map[59]=77;_chi_line_map[60]=80;_chi_line_map[61]=81;_chi_line_map[62]=75;local function _chi_error(err) local _chi_message=tostring(err); for _chi_generated,_chi_source_line in pairs(_chi_line_map) do local _chi_token=_chi_short_source..':'.._chi_generated..':'; local _chi_start,_chi_end=string.find(_chi_message,_chi_token,1,true); if _chi_start then return string.sub(_chi_message,1,_chi_start-1).._chi_source..':'.._chi_source_line..':'..string.sub(_chi_message,_chi_end+1) end end; return _chi_message end;local _chi_ok,_chi_result=xpcall(_chi_run,_chi_error);if not _chi_ok then error(_chi_result,0) end;return _chi_result end;m10();function m11() local _chi_line_map={};local function _chi_run()local __P_ = package.loaded['std/io'] or {_package={},_types={}};package.loaded['std/io'] = __P_;local __S_ = __P_._package;local __T_ = __P_._types;__S_.readLine={public=true,mutable=false,type='{tag="fn",types={{tag="string"}},typeParams={},defaults=0}'};local __std__lang = require("std/lang");
 function __P_.readLine()
